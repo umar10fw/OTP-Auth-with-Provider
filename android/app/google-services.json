@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637877623667",
+    "project_id": "nextgen-otpauth",
+    "storage_bucket": "nextgen-otpauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637877623667:android:5b1508280b4c9aca8a4306",
+        "android_client_info": {
+          "package_name": "com.example.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXMNui2gbMiuJlS7Ar6yWfwqBxdrYMShI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
